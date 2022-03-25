@@ -38,8 +38,19 @@ tide_models/fes2014/ocean_tide/
 > **Note**: If you downloaded `ocean_tide_extrapolated.tar.xz`, you will need to rename the extracted `ocean_tide_extrapolated` folder to `ocean_tide`.
 
 ### Modelling tides
-Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository.
+Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository:
+```
+model_tides(
+        x=lons,
+        y=lats,
+        time=datetime_array,
+        directory='tide_models',
+        model='FES2014'
+)
+```
+In the DEA Coastlines code, [this function is used in the `raster` module]( https://github.com/GeoscienceAustralia/dea-coastlines/blob/f5351b81c13ea2467818473e4b3a8f45edff02ee/deafrica_coastlines/raster.py#L452-L458) as part of the annual water index composite generation process.
 
+Depending on where you created the `tide_models` directory, you may need to update the [`directory` parameter of the `model_tide_points` function to point to the location of the FES2014 model files](https://github.com/GeoscienceAustralia/dea-coastlines/blob/f5351b81c13ea2467818473e4b3a8f45edff02ee/deafrica_coastlines/raster.py#L406).
 
 
 
