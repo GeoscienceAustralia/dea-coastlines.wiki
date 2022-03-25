@@ -1,13 +1,13 @@
-The `deafrica` branch of this repository has been updated to model tides using the FES2014 Finite Element Solution tide model, using functions at tools from the pyTMD Python package.
+The `deafrica` branch of this repository has been updated to model tides using the [FES2014 Finite Element Solution tide model](https://www.aviso.altimetry.fr/es/data/products/auxiliary-products/global-tide-fes/description-fes2014.html), using functions at tools from the [pyTMD Python package](https://pytmd.readthedocs.io/). To set up this for the first time, follow the instructions below.
 
 ### Getting started with FES2014
 
-1. [Register with AVISO+](https://www.aviso.altimetry.fr/en/data/data-access/registration-form.html), and select `FES2014 / FES2012 (Oceanic Tides Heights)` from the `PRODUCT SELECTION` section
+1. [Register with AVISO+](https://www.aviso.altimetry.fr/en/data/data-access/registration-form.html), and select `FES2014 / FES2012 (Oceanic Tides Heights)` from the `PRODUCT SELECTION` section:
 
 ![image](https://user-images.githubusercontent.com/17680388/160057710-dbb0c8b9-56e9-451a-91c3-d90e503d8512.png)
 
 2. Once your registration is complete, login to [MY AVISO+](https://www.aviso.altimetry.fr/en/my-aviso-plus.html).
-3. Once logged in, select [My products](https://www.aviso.altimetry.fr/en/my-aviso-plus/my-products.html) in the left-hand menu
+3. Once logged in, select [My products](https://www.aviso.altimetry.fr/en/my-aviso-plus/my-products.html) in the left-hand menu:
 
 ![image](https://user-images.githubusercontent.com/17680388/160057999-381fb818-e379-46cb-a3c4-a836308a96d8.png)
 
@@ -15,7 +15,7 @@ The `deafrica` branch of this repository has been updated to model tides using t
 
 ![image](https://user-images.githubusercontent.com/17680388/160058064-77430ddf-1939-449d-86e7-f05b27ca768a.png)
 
-5. Using an FTP client like FileZilla, log in to the FTP using your AVISO+ username and password
+5. Using an FTP client like FileZilla, log in to the FTP using your AVISO+ username and password:
 
 ![image](https://user-images.githubusercontent.com/17680388/160058263-b0b1da72-e5ac-47ca-b1d0-544569d3f06a.png)
 
@@ -23,7 +23,7 @@ The `deafrica` branch of this repository has been updated to model tides using t
 - `fes2014a_loadtide/load_tide.tar.xz` 
 - `fes2014b_elevations/ocean_tide.tar.xz` (_or_ `fes2014b_elevations_extrapolated/ocean_tide_extrapolated.tar.xz`; this extrapolated version includes additional coverage of the coastal zone, which can be useful for coastal applications)
 
-7. Create a new folder (i.e. `tide_models/fes2014/`) to store the model files in a location where you will run DEA Coastlines code. Extract `load_tide.tar.xz` and `ocean_tide.tar.xz` into this folder (e.g. `tar -xf load_tide.tar.xz`). You should end up with the following directory structure containing the extracted NetCDF files:
+7. Create a new folder (i.e. `tide_models/fes2014/`) to store the model files in a location that will be accessible to the DEA Coastlines code. Extract `load_tide.tar.xz` and `ocean_tide.tar.xz` into this folder (e.g. `tar -xf load_tide.tar.xz`). You should end up with the following directory structure containing the extracted NetCDF files:
 ```
 tide_models/fes2014/load_tide/
     |- 2n2.nc
