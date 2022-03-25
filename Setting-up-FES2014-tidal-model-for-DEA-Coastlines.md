@@ -51,8 +51,7 @@ model_tides(
         x=lons,
         y=lats,
         time=example_times.values,
-        directory='tide_models',
-        model='FES2014'
+        directory='tide_models'
 )
 ```
 In the DEA Coastlines code, [this function is used in the `raster` module]( https://github.com/GeoscienceAustralia/dea-coastlines/blob/f5351b81c13ea2467818473e4b3a8f45edff02ee/deafrica_coastlines/raster.py#L452-L458) as part of the annual water index composite generation process.
