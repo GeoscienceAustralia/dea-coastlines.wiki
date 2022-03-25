@@ -35,6 +35,8 @@ tide_models/fes2014/ocean_tide/
     |- t2.nc
 ```
 
+> **Note**: If you downloaded `ocean_tide_extrapolated.tar.xz`, you will need to rename the extracted `ocean_tide_extrapolated` folder to `ocean_tide`.
+
 ### Modelling tides
 Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository.
 
