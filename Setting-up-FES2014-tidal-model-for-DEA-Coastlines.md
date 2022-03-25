@@ -40,10 +40,17 @@ tide_models/fes2014/ocean_tide/
 ### Modelling tides
 Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository:
 ```
+import pandas as pd
+from deafrica_coastlines.raster import model_tides
+
+lons=[155, 160] 
+lats=[-35, -36] 
+example_times = pd.date_range("2022-01-01", "2022-01-04", freq="1D")
+
 model_tides(
         x=lons,
         y=lats,
-        time=datetime_array,
+        time=example_times.values,
         directory='tide_models',
         model='FES2014'
 )
