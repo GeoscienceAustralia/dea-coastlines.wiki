@@ -1,6 +1,6 @@
-The [`deafrica` branch](https://github.com/GeoscienceAustralia/dea-coastlines/tree/deafrica) of this repository has been updated to model tides using the [FES2014 Finite Element Solution tide model](https://www.aviso.altimetry.fr/es/data/products/auxiliary-products/global-tide-fes/description-fes2014.html), using functions and tools from the [pyTMD Python package](https://pytmd.readthedocs.io/). To set up this for the first time, follow the instructions below.
+The [`deafrica` branch](https://github.com/GeoscienceAustralia/dea-coastlines/tree/deafrica) of this repository has been updated to model tides using functions and tools from the [pyTMD Python package](https://pytmd.readthedocs.io/). To set up this for the first time, follow the instructions below.
 
-### Getting started with FES2014
+### Getting started with the [FES2014 Finite Element Solution tide model](https://www.aviso.altimetry.fr/es/data/products/auxiliary-products/global-tide-fes/description-fes2014.html)
 
 1. [Register with AVISO+](https://www.aviso.altimetry.fr/en/data/data-access/registration-form.html), and select `FES2014 / FES2012 (Oceanic Tides Heights)` from the `PRODUCT SELECTION` section:
 
