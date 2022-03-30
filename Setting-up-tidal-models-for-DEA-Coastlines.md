@@ -38,7 +38,11 @@ tide_models/fes2014/ocean_tide/
 > **Note**: If you downloaded `ocean_tide_extrapolated.tar.xz`, you will need to rename the extracted `ocean_tide_extrapolated` folder to `ocean_tide`.
 
 ### Modelling tides
-Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository:
+If the `pyTMD` Python package is not installed on your system, this can be installed using:
+```
+pip install pytmd
+```
+Tides from FES2014 can now be modelled using the `model_tides` function on the DEAfrica Coastlines branch of this repository. 
 ```
 import pandas as pd
 from deafrica_coastlines.raster import model_tides
