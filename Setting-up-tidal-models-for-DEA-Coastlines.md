@@ -58,9 +58,9 @@ model_tides(
         directory='tide_models'
 )
 ```
-In the DEA Coastlines code, [this function is used in the `raster` module]( https://github.com/GeoscienceAustralia/dea-coastlines/blob/f5351b81c13ea2467818473e4b3a8f45edff02ee/deafrica_coastlines/raster.py#L452-L458) as part of the annual water index composite generation process.
+In the DEA Coastlines code, this function is used in the `raster` module as part of the annual water index composite generation process.
 
-Depending on where you created the `tide_models` directory, you may need to update the [`directory` parameter of the `model_tide_points` function to point to the location of the FES2014 model files](https://github.com/GeoscienceAustralia/dea-coastlines/blob/f5351b81c13ea2467818473e4b3a8f45edff02ee/deafrica_coastlines/raster.py#L406).
+Depending on where you created the `tide_models` directory, you may need to update the `directory` parameter of the `model_tide_points` function to point to the location of the FES2014 model files.
 
 
 
